@@ -1,0 +1,8 @@
+.env.prod
+.env.*
+!.env.prod.example
+backups/
+data/
+*.dump
+*.tar
+*.tar.gz
